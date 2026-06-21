@@ -1,0 +1,15 @@
+{
+  "_comment": "Beispiel-Konfiguration für Claude Desktop. Speichern unter ~/Library/Application Support/Claude/claude_desktop_config.json (macOS) bzw. %APPDATA%\\Claude\\claude_desktop_config.json (Windows). Nach Änderung Claude Desktop neu starten.",
+  "mcpServers": {
+    "uzh-oa": {
+      "command": "uzh-oa-mcp",
+      "args": [],
+      "_alternativeCommand": {
+        "_note": "Falls 'uzh-oa-mcp' nicht im PATH ist, stattdessen so:",
+        "command": "python",
+        "args": ["-m", "uzh_oa_mcp.server"],
+        "cwd": "/ABSOLUTER/PFAD/zum/uzh-oa-mcp"
+      }
+    }
+  }
+}
